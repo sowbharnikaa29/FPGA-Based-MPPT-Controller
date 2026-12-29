@@ -1,2 +1,2 @@
-# FPGA-Based-MPPT-Controller
-Solar MPPT using P&amp;O algorithm
+# FOCV-MPPT-Controller
+	FPGA-Based Fractional Open-Circuit Voltage MPPT Controller
